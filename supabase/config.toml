@@ -1,0 +1,17 @@
+project_id = "cice"
+
+[functions.generate-one-pager]
+verify_jwt = true
+
+# Chamadas sem JWT de usuário (cron / Garmin / servidor):
+[functions.generate-brief]
+verify_jwt = false
+
+[functions.send-push]
+verify_jwt = false
+
+[functions.garmin-oauth]
+verify_jwt = false
+
+[functions.garmin-webhook]
+verify_jwt = false

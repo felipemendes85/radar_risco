@@ -1,0 +1,41 @@
+name: cice
+description: "Pregnancy Co-pilot — acompanhamento da gravidez da Cecília (Cice)."
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Backend
+  supabase_flutter: ^2.8.0
+
+  # Estado
+  flutter_riverpod: ^2.6.1
+
+  # Push (FCM cobre Android e iOS via APNs)
+  firebase_core: ^3.8.0
+  firebase_messaging: ^15.1.5
+
+  # OAuth Garmin (abre o navegador para autorizar)
+  url_launcher: ^6.3.1
+
+  # UI / dados (versão alinhada ao flutter_localizations do seu SDK)
+  intl: any
+
+  # Exportar one-pager em PDF
+  printing: ^5.13.4
+  pdf: ^3.11.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
